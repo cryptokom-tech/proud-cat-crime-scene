@@ -1,6 +1,8 @@
 # Proud Cat, Obvious Crime Scene
 
 [![make.fun](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8.svg)](https://make.fun/c/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
+[![rank](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/cryptokom-tech/proud-cat-crime-scene/rank.svg)](https://make.fun/c/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
+[![reward](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/cryptokom-tech/proud-cat-crime-scene/reward.svg)](https://make.fun/c/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
 
 Entry for the make.fun bounty **"Proud Cat, Obvious Crime Scene: Wordless
 Picture Contest"**
